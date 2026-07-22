@@ -8,7 +8,7 @@
 
 ### Giriş
 
-Bu gizlilik politikası, **Yağız Karataş** ("Geliştirici", "biz", "bize") tarafından geliştirilen **Üniversite Ders Takip** ("Uygulama") mobil uygulamasının kullanıcılarının ("Kullanıcı", "siz", "sizin") kişisel verilerinin nasıl toplandığını, kullanıldığını, saklandığını ve korunduğunu açıklamaktadır.
+Bu gizlilik politikası, **Yağız Karataş** ("Geliştirici", "biz", "bize") tarafından geliştirilen **Üniversite Asistanın** ("Uygulama") mobil uygulamasının kullanıcılarının ("Kullanıcı", "siz", "sizin") kişisel verilerinin nasıl toplandığını, kullanıldığını, saklandığını ve korunduğunu açıklamaktadır.
 
 Uygulamayı kullanarak bu gizlilik politikasını kabul etmiş sayılırsınız.
 
@@ -105,7 +105,7 @@ Bu gizlilik politikası hakkında sorularınız veya talepleriniz için aşağı
 
 ### Introduction
 
-This privacy policy describes how **Yağız Karataş** ("Developer", "we", "us") collects, uses, stores, and protects the personal data of users ("User", "you", "your") of the **Üniversite Ders Takip** (University Course Tracker) mobile application ("Application").
+This privacy policy describes how **Yağız Karataş** ("Developer", "we", "us") collects, uses, stores, and protects the personal data of users ("User", "you", "your") of the **Üniversite Asistanın** (University Course Tracker) mobile application ("Application").
 
 By using the Application, you agree to this privacy policy.
 
