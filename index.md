@@ -98,7 +98,7 @@ Bu gizlilik politikası zaman zaman güncellenebilir. Önemli değişiklikler ya
 Bu gizlilik politikası hakkında sorularınız veya talepleriniz için aşağıdaki iletişim bilgilerini kullanabilirsiniz:
 
 - **Geliştirici:** Yağız Karataş
-- **E-posta:** yagiz.krt1@gmail.com
+- **E-posta:** yagiz.krts1@gmail.com
 
 ---
 
