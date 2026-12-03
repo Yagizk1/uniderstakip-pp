@@ -85,7 +85,7 @@ Uygulama, 13 yaşın altındaki çocuklara yönelik değildir. Bilerek 13 yaşı
 
 Kullanıcı olarak aşağıdaki haklara sahipsiniz:
 - **Veri erişimi:** Saklanan verilerinize uygulama üzerinden erişebilirsiniz.
-- **Veri ve hesap silme:** Google hesabınızla giriş yaptıysanız, uygulama içinden **Ayarlar → "Hesabımı ve verilerimi sil"** seçeneğiyle hesabınızı ve buluttaki tüm verilerinizi (dersler, devamsızlıklar, notlar, ders programı) anında ve kalıcı olarak silebilirsiniz. Uygulamaya erişiminiz yoksa "İletişim" bölümündeki adrese e-posta göndererek silme talebinde bulunabilirsiniz. Misafir verileri, uygulamayı kaldırarak silinir.
+- **Veri ve hesap silme:** Google hesabınızla giriş yaptıysanız, uygulama içinden **Ayarlar → "Hesabımı ve verilerimi sil"** seçeneğiyle hesabınızı ve buluttaki tüm verilerinizi (dersler, devamsızlıklar, notlar, ders programı) anında ve kalıcı olarak silebilirsiniz. Uygulamaya erişiminiz yoksa "İletişim" bölümündeki adrese e-posta göndererek silme talebinde bulunabilirsiniz. Misafir verileri, uygulamayı kaldırarak silinir. Ayrıntılı adımlar: [Hesap ve Veri Silme](https://yagizk1.github.io/uniderstakip-pp/hesap-silme/)
 - **Reklam tercihleri:** Kişiselleştirilmiş reklam tercihlerinizi cihaz ayarlarından yönetebilirsiniz.
 - **Bildirim tercihleri:** Bildirimleri istediğiniz zaman kapatabilirsiniz.
 
@@ -183,7 +183,7 @@ The application is not intended for children under the age of 13. We do not know
 
 As a user, you have the following rights:
 - **Data access:** You can access your stored data through the application.
-- **Account and data deletion:** If you signed in with your Google account, you can permanently delete your account and all of your cloud data (courses, absences, notes, schedule) from within the app via **Settings → "Delete my account and data"**. If you no longer have access to the app, you can request deletion by emailing the address in the "Contact" section. Guest data is deleted by uninstalling the application.
+- **Account and data deletion:** If you signed in with your Google account, you can permanently delete your account and all of your cloud data (courses, absences, notes, schedule) from within the app via **Settings → "Delete my account and data"**. If you no longer have access to the app, you can request deletion by emailing the address in the "Contact" section. Guest data is deleted by uninstalling the application. Detailed steps: [Account & Data Deletion](https://yagizk1.github.io/uniderstakip-pp/hesap-silme/)
 - **Ad preferences:** You can manage your personalized ad preferences through your device settings.
 - **Notification preferences:** You can disable notifications at any time.
 
