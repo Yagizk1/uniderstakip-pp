@@ -1,6 +1,6 @@
 # Gizlilik Politikası / Privacy Policy
 
-**Son Güncelleme / Last Updated:** 16 Temmuz 2026 / July 16, 2026
+**Son Güncelleme / Last Updated:** 3 Aralık 2026 / December 3, 2026
 
 ---
 
@@ -66,6 +66,7 @@ Bu üçüncü taraf hizmetleri kendi gizlilik politikalarına tabidir ve veri to
 
 - **Bulut verileri:** Google ile giriş yapan kullanıcıların verileri, Google Cloud Firestore'da güvenli bir şekilde saklanır. Google'ın endüstri standardı güvenlik önlemleri uygulanmaktadır.
 - **Yerel veriler:** Misafir kullanıcıların verileri yalnızca cihazın yerel hafızasında (SharedPreferences) saklanır ve uygulamanın silinmesiyle birlikte kalıcı olarak silinir.
+- **Ders dosyaları:** Derslere eklediğiniz dosyalar yalnızca cihazınızda saklanır, buluta yüklenmez ve yedeklenmez.
 - Verileriniz üçüncü taraflarla satılmaz, kiralanmaz veya ticari amaçlarla paylaşılmaz.
 
 ### Bildirimler
@@ -84,7 +85,7 @@ Uygulama, 13 yaşın altındaki çocuklara yönelik değildir. Bilerek 13 yaşı
 
 Kullanıcı olarak aşağıdaki haklara sahipsiniz:
 - **Veri erişimi:** Saklanan verilerinize uygulama üzerinden erişebilirsiniz.
-- **Veri silme:** Google hesabınızla giriş yaptıysanız, hesabınızı silerek tüm bulut verilerinizin silinmesini talep edebilirsiniz. Misafir verileri, uygulamayı kaldırarak silinir.
+- **Veri ve hesap silme:** Google hesabınızla giriş yaptıysanız, uygulama içinden **Ayarlar → "Hesabımı ve verilerimi sil"** seçeneğiyle hesabınızı ve buluttaki tüm verilerinizi (dersler, devamsızlıklar, notlar, ders programı) anında ve kalıcı olarak silebilirsiniz. Uygulamaya erişiminiz yoksa "İletişim" bölümündeki adrese e-posta göndererek silme talebinde bulunabilirsiniz. Misafir verileri, uygulamayı kaldırarak silinir.
 - **Reklam tercihleri:** Kişiselleştirilmiş reklam tercihlerinizi cihaz ayarlarından yönetebilirsiniz.
 - **Bildirim tercihleri:** Bildirimleri istediğiniz zaman kapatabilirsiniz.
 
@@ -163,6 +164,7 @@ These third-party services are subject to their own privacy policies. We recomme
 
 - **Cloud data:** Data from users who sign in with Google is securely stored in Google Cloud Firestore, protected by Google's industry-standard security measures.
 - **Local data:** Guest users' data is stored only in the device's local storage (SharedPreferences) and is permanently deleted when the application is uninstalled.
+- **Course files:** Files you attach to courses are stored only on your device; they are never uploaded or backed up to the cloud.
 - Your data is never sold, rented, or shared with third parties for commercial purposes.
 
 ### Notifications
@@ -181,7 +183,7 @@ The application is not intended for children under the age of 13. We do not know
 
 As a user, you have the following rights:
 - **Data access:** You can access your stored data through the application.
-- **Data deletion:** If you signed in with your Google account, you can request deletion of all your cloud data by deleting your account. Guest data is deleted by uninstalling the application.
+- **Account and data deletion:** If you signed in with your Google account, you can permanently delete your account and all of your cloud data (courses, absences, notes, schedule) from within the app via **Settings → "Delete my account and data"**. If you no longer have access to the app, you can request deletion by emailing the address in the "Contact" section. Guest data is deleted by uninstalling the application.
 - **Ad preferences:** You can manage your personalized ad preferences through your device settings.
 - **Notification preferences:** You can disable notifications at any time.
 
