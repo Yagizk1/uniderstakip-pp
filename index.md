@@ -1,6 +1,6 @@
 # Gizlilik Politikası / Privacy Policy
 
-**Son Güncelleme / Last Updated:** 3 Aralık 2026 / December 3, 2026
+**Son Güncelleme / Last Updated:** 17 Aralık 2026 / December 17, 2026
 
 ---
 
@@ -20,6 +20,8 @@ Uygulamayı **Google ile Giriş Yap** seçeneği ile kullandığınızda, Google
 - E-posta adresi
 - Profil fotoğrafı URL'si
 - Google kullanıcı kimliği (UID)
+
+iPhone ve iPad'de **Apple ile Giriş Yap** seçeneğini kullandığınızda, Apple'dan yalnızca adınız ve e-posta adresiniz alınır. Apple'ın "E-postamı Gizle" özelliğini seçerseniz gerçek e-posta adresiniz yerine Apple'ın oluşturduğu bir aktarma adresi paylaşılır. Ayrıca bir Apple kullanıcı kimliği oluşturulur.
 
 Bu bilgiler yalnızca kimlik doğrulama ve verilerinizi cihazlar arasında senkronize etmek amacıyla kullanılır.
 
@@ -45,7 +47,7 @@ Uygulama, reklam hizmetleri aracılığıyla aşağıdaki verileri otomatik olar
 Toplanan veriler yalnızca aşağıdaki amaçlarla kullanılır:
 - Devamsızlık takibi ve ders yönetimi hizmetinin sağlanması
 - Haftalık program ve bildirim hatırlatma özelliklerinin çalıştırılması
-- Verilerinizin Google hesabınızla cihazlar arasında senkronize edilmesi
+- Verilerinizin Google veya Apple hesabınızla cihazlar arasında senkronize edilmesi
 - Uygulamanın ücretsiz sunulabilmesi için reklam gösterimi
 - Uygulama performansının iyileştirilmesi
 
@@ -58,13 +60,14 @@ Uygulama aşağıdaki üçüncü taraf hizmetlerini kullanmaktadır:
 | **Google Firebase Authentication** | Kullanıcı girişi ve kimlik doğrulama | [Firebase Gizlilik Politikası](https://firebase.google.com/support/privacy) |
 | **Google Cloud Firestore** | Kullanıcı verilerinin bulutta saklanması | [Google Cloud Gizlilik Politikası](https://cloud.google.com/terms/cloud-privacy-notice) |
 | **Google AdMob** | Uygulama içi reklam gösterimi | [AdMob Gizlilik Politikası](https://policies.google.com/privacy) |
-| **Google Play In-App Updates** | Uygulama güncelleme kontrolü | [Google Play Gizlilik Politikası](https://policies.google.com/privacy) |
+| **Google Play In-App Updates** (yalnızca Android) | Uygulama güncelleme kontrolü | [Google Play Gizlilik Politikası](https://policies.google.com/privacy) |
+| **Apple ile Giriş** (yalnızca iOS) | Kullanıcı girişi ve kimlik doğrulama | [Apple Gizlilik Politikası](https://www.apple.com/tr/legal/privacy/) |
 
 Bu üçüncü taraf hizmetleri kendi gizlilik politikalarına tabidir ve veri toplama uygulamaları hakkında detaylı bilgi için yukarıdaki bağlantıları ziyaret etmenizi öneririz.
 
 ### Veri Saklama ve Güvenlik
 
-- **Bulut verileri:** Google ile giriş yapan kullanıcıların verileri, Google Cloud Firestore'da güvenli bir şekilde saklanır. Google'ın endüstri standardı güvenlik önlemleri uygulanmaktadır.
+- **Bulut verileri:** Google veya Apple ile giriş yapan kullanıcıların verileri, Google Cloud Firestore'da güvenli bir şekilde saklanır. Google'ın endüstri standardı güvenlik önlemleri uygulanmaktadır.
 - **Yerel veriler:** Misafir kullanıcıların verileri yalnızca cihazın yerel hafızasında (SharedPreferences) saklanır ve uygulamanın silinmesiyle birlikte kalıcı olarak silinir.
 - **Ders dosyaları:** Derslere eklediğiniz dosyalar yalnızca cihazınızda saklanır, buluta yüklenmez ve yedeklenmez.
 - Verileriniz üçüncü taraflarla satılmaz, kiralanmaz veya ticari amaçlarla paylaşılmaz.
@@ -75,7 +78,7 @@ Uygulama, ders hatırlatmaları için yerel bildirimler gönderebilir. Bu bildir
 
 ### Reklamlar
 
-Uygulama, ücretsiz olarak sunulabilmesi için **Google AdMob** aracılığıyla reklamlar göstermektedir. AdMob, kişiselleştirilmiş veya kişiselleştirilmemiş reklamlar göstermek için belirli cihaz bilgilerini toplayabilir. Avrupa Birliği ülkelerindeki kullanıcılar için GDPR uyumlu bir onay formu sunulmaktadır.
+Uygulama, ücretsiz olarak sunulabilmesi için **Google AdMob** aracılığıyla reklamlar göstermektedir. AdMob, kişiselleştirilmiş veya kişiselleştirilmemiş reklamlar göstermek için belirli cihaz bilgilerini toplayabilir. Avrupa Birliği ülkelerindeki kullanıcılar için GDPR uyumlu bir onay formu sunulmaktadır. iPhone ve iPad'de reklam kimliğiniz (IDFA) yalnızca Apple'ın "Uygulama İzleme Şeffaflığı" penceresinde izin verirseniz kullanılır; izin vermezseniz reklamlar kişiselleştirilmeden gösterilir. Bu tercihi istediğiniz zaman **Ayarlar → Gizlilik ve Güvenlik → İzleme** bölümünden değiştirebilirsiniz.
 
 ### Çocukların Gizliliği
 
@@ -85,7 +88,7 @@ Uygulama, 13 yaşın altındaki çocuklara yönelik değildir. Bilerek 13 yaşı
 
 Kullanıcı olarak aşağıdaki haklara sahipsiniz:
 - **Veri erişimi:** Saklanan verilerinize uygulama üzerinden erişebilirsiniz.
-- **Veri ve hesap silme:** Google hesabınızla giriş yaptıysanız, uygulama içinden **Ayarlar → "Hesabımı ve verilerimi sil"** seçeneğiyle hesabınızı ve buluttaki tüm verilerinizi (dersler, devamsızlıklar, notlar, ders programı) anında ve kalıcı olarak silebilirsiniz. Uygulamaya erişiminiz yoksa "İletişim" bölümündeki adrese e-posta göndererek silme talebinde bulunabilirsiniz. Misafir verileri, uygulamayı kaldırarak silinir. Ayrıntılı adımlar: [Hesap ve Veri Silme](https://yagizk1.github.io/uniderstakip-pp/hesap-silme/)
+- **Veri ve hesap silme:** Google veya Apple hesabınızla giriş yaptıysanız, uygulama içinden **Ayarlar → "Hesabımı ve verilerimi sil"** seçeneğiyle hesabınızı ve buluttaki tüm verilerinizi (dersler, devamsızlıklar, notlar, ders programı) anında ve kalıcı olarak silebilirsiniz. Uygulamaya erişiminiz yoksa "İletişim" bölümündeki adrese e-posta göndererek silme talebinde bulunabilirsiniz. Apple ile oluşturulan hesaplar silindiğinde, uygulamaya Apple hesabınız üzerinden verilen yetki de iptal edilir. Misafir verileri, uygulamayı kaldırarak silinir. Ayrıntılı adımlar: [Hesap ve Veri Silme](https://yagizk1.github.io/uniderstakip-pp/hesap-silme/)
 - **Reklam tercihleri:** Kişiselleştirilmiş reklam tercihlerinizi cihaz ayarlarından yönetebilirsiniz.
 - **Bildirim tercihleri:** Bildirimleri istediğiniz zaman kapatabilirsiniz.
 
@@ -119,6 +122,8 @@ When you use the **Sign in with Google** option, the following information is re
 - Profile photo URL
 - Google user ID (UID)
 
+On iPhone and iPad, when you use **Sign in with Apple**, only your name and email address are received from Apple. If you choose Apple's "Hide My Email" option, an Apple-generated relay address is shared instead of your real email address. An Apple user identifier is also created.
+
 This information is used solely for authentication and to synchronize your data across devices.
 
 **Note:** If you choose "Continue as Guest," no personal information is collected; your data is stored only locally on your device.
@@ -143,7 +148,7 @@ The application may automatically collect the following data through advertising
 Collected data is used solely for the following purposes:
 - Providing attendance tracking and course management services
 - Operating weekly schedule and notification reminder features
-- Synchronizing your data across devices via your Google account
+- Synchronizing your data across devices via your Google or Apple account
 - Displaying advertisements to keep the application free
 - Improving application performance
 
@@ -156,13 +161,14 @@ The application uses the following third-party services:
 | **Google Firebase Authentication** | User login and authentication | [Firebase Privacy Policy](https://firebase.google.com/support/privacy) |
 | **Google Cloud Firestore** | Cloud storage of user data | [Google Cloud Privacy Notice](https://cloud.google.com/terms/cloud-privacy-notice) |
 | **Google AdMob** | In-app advertising | [AdMob Privacy Policy](https://policies.google.com/privacy) |
-| **Google Play In-App Updates** | Application update checks | [Google Play Privacy Policy](https://policies.google.com/privacy) |
+| **Google Play In-App Updates** (Android only) | Application update checks | [Google Play Privacy Policy](https://policies.google.com/privacy) |
+| **Sign in with Apple** (iOS only) | User login and authentication | [Apple Privacy Policy](https://www.apple.com/legal/privacy/) |
 
 These third-party services are subject to their own privacy policies. We recommend visiting the links above for detailed information about their data collection practices.
 
 ### Data Storage and Security
 
-- **Cloud data:** Data from users who sign in with Google is securely stored in Google Cloud Firestore, protected by Google's industry-standard security measures.
+- **Cloud data:** Data from users who sign in with Google or Apple is securely stored in Google Cloud Firestore, protected by Google's industry-standard security measures.
 - **Local data:** Guest users' data is stored only in the device's local storage (SharedPreferences) and is permanently deleted when the application is uninstalled.
 - **Course files:** Files you attach to courses are stored only on your device; they are never uploaded or backed up to the cloud.
 - Your data is never sold, rented, or shared with third parties for commercial purposes.
@@ -173,7 +179,7 @@ The application may send local notifications for course reminders. These notific
 
 ### Advertisements
 
-The application displays advertisements through **Google AdMob** to remain free of charge. AdMob may collect certain device information to display personalized or non-personalized ads. A GDPR-compliant consent form is presented to users in European Union countries.
+The application displays advertisements through **Google AdMob** to remain free of charge. AdMob may collect certain device information to display personalized or non-personalized ads. A GDPR-compliant consent form is presented to users in European Union countries. On iPhone and iPad, your advertising identifier (IDFA) is used only if you allow it in Apple's "App Tracking Transparency" prompt; otherwise, ads are shown without personalization. You can change this at any time in **Settings → Privacy & Security → Tracking**.
 
 ### Children's Privacy
 
@@ -183,7 +189,7 @@ The application is not intended for children under the age of 13. We do not know
 
 As a user, you have the following rights:
 - **Data access:** You can access your stored data through the application.
-- **Account and data deletion:** If you signed in with your Google account, you can permanently delete your account and all of your cloud data (courses, absences, notes, schedule) from within the app via **Settings → "Delete my account and data"**. If you no longer have access to the app, you can request deletion by emailing the address in the "Contact" section. Guest data is deleted by uninstalling the application. Detailed steps: [Account & Data Deletion](https://yagizk1.github.io/uniderstakip-pp/hesap-silme/)
+- **Account and data deletion:** If you signed in with your Google or Apple account, you can permanently delete your account and all of your cloud data (courses, absences, notes, schedule) from within the app via **Settings → "Delete my account and data"**. If you no longer have access to the app, you can request deletion by emailing the address in the "Contact" section. When an account created with Apple is deleted, the authorization granted to the app through your Apple account is also revoked. Guest data is deleted by uninstalling the application. Detailed steps: [Account & Data Deletion](https://yagizk1.github.io/uniderstakip-pp/hesap-silme/)
 - **Ad preferences:** You can manage your personalized ad preferences through your device settings.
 - **Notification preferences:** You can disable notifications at any time.
 
