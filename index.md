@@ -1,6 +1,6 @@
 # Gizlilik Politikası / Privacy Policy
 
-**Son Güncelleme / Last Updated:** 17 Aralık 2026 / December 17, 2026
+**Son Güncelleme / Last Updated:** 20 Aralık 2026 / December 20, 2026
 
 ---
 
@@ -78,7 +78,7 @@ Uygulama, ders hatırlatmaları için yerel bildirimler gönderebilir. Bu bildir
 
 ### Reklamlar
 
-Uygulama, ücretsiz olarak sunulabilmesi için **Google AdMob** aracılığıyla reklamlar göstermektedir. AdMob, kişiselleştirilmiş veya kişiselleştirilmemiş reklamlar göstermek için belirli cihaz bilgilerini toplayabilir. Avrupa Birliği ülkelerindeki kullanıcılar için GDPR uyumlu bir onay formu sunulmaktadır. iPhone ve iPad'de reklam kimliğiniz (IDFA) yalnızca Apple'ın "Uygulama İzleme Şeffaflığı" penceresinde izin verirseniz kullanılır; izin vermezseniz reklamlar kişiselleştirilmeden gösterilir. Bu tercihi istediğiniz zaman **Ayarlar → Gizlilik ve Güvenlik → İzleme** bölümünden değiştirebilirsiniz.
+Uygulama, ücretsiz olarak sunulabilmesi için **Google AdMob** aracılığıyla reklamlar göstermektedir. AdMob, kişiselleştirilmiş veya kişiselleştirilmemiş reklamlar göstermek için belirli cihaz bilgilerini toplayabilir. AdMob, IP adresinizden yaklaşık konumunuzu tahmin edebilir. Avrupa Birliği ülkelerindeki kullanıcılar için GDPR uyumlu bir onay formu sunulmaktadır. iPhone ve iPad'de reklam kimliğiniz (IDFA) yalnızca Apple'ın "Uygulama İzleme Şeffaflığı" penceresinde izin verirseniz kullanılır; izin vermezseniz reklamlar kişiselleştirilmeden gösterilir. Bu tercihi istediğiniz zaman **Ayarlar → Gizlilik ve Güvenlik → İzleme** bölümünden değiştirebilirsiniz.
 
 ### Çocukların Gizliliği
 
@@ -179,7 +179,7 @@ The application may send local notifications for course reminders. These notific
 
 ### Advertisements
 
-The application displays advertisements through **Google AdMob** to remain free of charge. AdMob may collect certain device information to display personalized or non-personalized ads. A GDPR-compliant consent form is presented to users in European Union countries. On iPhone and iPad, your advertising identifier (IDFA) is used only if you allow it in Apple's "App Tracking Transparency" prompt; otherwise, ads are shown without personalization. You can change this at any time in **Settings → Privacy & Security → Tracking**.
+The application displays advertisements through **Google AdMob** to remain free of charge. AdMob may collect certain device information to display personalized or non-personalized ads. AdMob may estimate your approximate location from your IP address. A GDPR-compliant consent form is presented to users in European Union countries. On iPhone and iPad, your advertising identifier (IDFA) is used only if you allow it in Apple's "App Tracking Transparency" prompt; otherwise, ads are shown without personalization. You can change this at any time in **Settings → Privacy & Security → Tracking**.
 
 ### Children's Privacy
 
